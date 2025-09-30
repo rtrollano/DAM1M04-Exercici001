@@ -1,0 +1,45 @@
+p {
+    color: green;
+}
+#titol {
+    font-weight: bold;
+    font-size: 2em;
+}
+.text-important {
+    color: red;
+    font-weight: bold;
+
+}
+.vermell {
+    color:red;
+}
+.gran { 
+    size:24px
+}
+.negreta{
+    font-weight: bold;
+}
+.subratllat {
+    text-decoration: underline;
+}
+.wiki:hover {
+    color: orange;
+    cursor: pointer;
+}
+p::before {
+  content: "👉 ";
+  color: blue;
+}
+p::after {
+  content: " ✔";
+  color: green;
+}
+#colorear{
+        color: green;
+}
+#colorear:first-child {
+        color: red;
+}
+#colorear:last-child {
+        color: blue;
+}
