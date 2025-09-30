@@ -34,12 +34,12 @@ p::after {
   content: " ✔";
   color: green;
 }
-#colorear{
+ul li{
         color: green;
 }
-#colorear:first-child {
+ul li:first-child {
         color: red;
 }
-#colorear:last-child {
+ul li:last-child {
         color: blue;
 }
